@@ -17,3 +17,5 @@ Mission to accompany Vietnamese dreams about aesthetic living space, sustainabil
 WEDO provides a comprehensive range of design and construction services, from civil to industrial
 
 Moreover, you can view my profile by following me on: [Facebook](https://www.facebook.com/wedo.vn) - [Twitter](https://twitter.com/wedo_vn) - [LinkedIn](https://www.linkedin.com/company/wedo-corporation/) - [Instagram](https://www.instagram.com/wedo.vn/) 
+
+Regards, WEDO
