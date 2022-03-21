@@ -14,7 +14,7 @@ Mr. Nguyen Hong Giang, CEO of the company has clearly affirmed: the unified miss
 
 Mission to accompany Vietnamese dreams about aesthetic living space, sustainability, high applicability and economy in construction architecture, WEDO is always a secure and solid fulcrum for customers.
 
-WEDO provides a comprehensive range of design and construction services, from civil to industrial
+WEDO provides a comprehensive range of design and [construction services](https://wedo.vn/thiet-ke-nha/), from civil to industrial
 
 Moreover, you can view my profile by following me on: [Facebook](https://www.facebook.com/wedo.vn) - [Twitter](https://twitter.com/wedo_vn) - [LinkedIn](https://www.linkedin.com/company/wedo-corporation/) - [Instagram](https://www.instagram.com/wedo.vn/) 
 
